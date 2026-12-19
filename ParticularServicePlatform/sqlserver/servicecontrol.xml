@@ -21,7 +21,7 @@ Additional optional environment variables can be configured. See "https://docs.p
   <Category>Tools: Status:Stable</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://www.gravatar.com/avatar/4160e88ff57936ccec0dbaabc67b02f7?s=120&amp;amp;r=g&amp;amp;d=404</Icon>
+  <Icon>https://raw.githubusercontent.com/warwickschroeder/unraid-docker-templates/main/images/shared-servicecontrol-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>--setup-and-run</PostArgs>
   <CPUset/>
